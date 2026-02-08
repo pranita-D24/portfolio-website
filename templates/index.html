@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pranita Dhobale - Full Stack Python Developer & AIML Student Portfolio - Showcasing projects, skills, and experience">
+    <title>Pranita Dhobale | Full Stack Python Developer</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='images/favicon.png') }}">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="#home" class="logo">
+                    <span class="logo-text">Pranita.dev</span>
+                </a>
+                
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <p class="hero-greeting">Hi, I'm</p>
+                    <h1 class="hero-name">
+                        <span class="typing-text" id="typing-text">Pranita Dhobale</span>
+                    </h1>
+                    <h2 class="hero-title">Full Stack Python Developer & AIML Student</h2>
+                    <p class="hero-description">
+                        Final-year Computer Engineering student passionate about building scalable Python and 
+                        full-stack web applications. I specialize in Django, Flask, React, and modern web technologies 
+                        with a focus on creating impactful digital experiences.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/pranita-D24" target="_blank" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/pranita-dhobale" target="_blank" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:pranitadhobale.work@gmail.com" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="https://codechef.com/users/each_cattle_21" target="_blank" aria-label="CodeChef">
+                            <i class="fas fa-code"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <img src="{{ url_for('static', filename='images/pranita photo.jpeg') }}" alt="Pranita Dhobale">
+                        <div class="image-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#about">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Get to know me better</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Professional Bio</h3>
+                    <p>
+                        I'm a passionate Full Stack Python Developer and final-year Computer Engineering student 
+                        specializing in Artificial Intelligence and Machine Learning. With demonstrated proficiency 
+                        in building scalable applications using Django, Flask, and React, I bring hands-on experience 
+                        in data analysis, Power BI dashboards, and modern web technologies.
+                    </p>
+                    <p>
+                        My approach combines strong problem-solving skills with a focus on data structures and 
+                        algorithms to create efficient, maintainable solutions. I'm constantly exploring new 
+                        technologies and best practices to stay at the forefront of web development.
+                    </p>
+                    
+                    <h3>Career Goals</h3>
+                    <p>
+                        I'm looking for opportunities to learn, grow, and contribute to real-world projects that 
+                        make a difference. My goal is to work on challenging problems that push the boundaries of 
+                        web development while collaborating with talented teams to build products that impact users' lives.
+                    </p>
+                    
+                    <h3>Education</h3>
+                    <div class="education-item">
+                        <h4>Bachelor of Engineering in Artificial Intelligence and Machine Learning</h4>
+                        <p class="education-details">Alard College of Engineering and Management, Pune University | Nov 2022 - May 2026</p>
+                        <p>CGPA: 8.76 / 10 (Till 6th Semester)</p>
+                    </div>
+                    
+                    <div class="education-item">
+                        <h4>Higher Secondary Certificate (HSC)</h4>
+                        <p class="education-details">Year: 2022 | Percentage: 76%</p>
+                    </div>
+                    
+                    <div class="education-item">
+                        <h4>Secondary School Certificate (SSC)</h4>
+                        <p class="education-details">Year: 2020 | Percentage: 89%</p>
+                    </div>
+                    
+                    <a href="{{ url_for('static', filename='resume/Resume.pdf') }}" class="btn btn-primary" download>
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skills & Technologies</h2>
+                <p class="section-subtitle">Tools I work with</p>
+            </div>
+            
+            <div class="skills-grid">
+                <!-- Programming Languages -->
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-js"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>SQL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Frameworks & Libraries -->
+                <div class="skill-category">
+                    <h3>Frameworks & Libraries</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-python"></i>
+                            <span>Django</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-flask"></i>
+                            <span>Flask</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-react"></i>
+                            <span>React.js</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-bootstrap"></i>
+                            <span>Bootstrap</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-server"></i>
+                            <span>Django REST</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tools & Technologies -->
+                <div class="skill-category">
+                    <h3>Tools & Technologies</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-code"></i>
+                            <span>VS Code</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Power BI</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-book"></i>
+                            <span>Jupyter</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-figma"></i>
+                            <span>Figma</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Core Competencies -->
+                <div class="skill-category">
+                    <h3>Core Competencies</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fas fa-project-diagram"></i>
+                            <span>DSA</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-lightbulb"></i>
+                            <span>Problem Solving</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-layer-group"></i>
+                            <span>Full-Stack Dev</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-network-wired"></i>
+                            <span>REST APIs</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-cube"></i>
+                            <span>OOP</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>DBMS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">Some things I've built</p>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1: TaskMaster -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="{{ url_for('static', filename='images/project1.jpg') }}" alt="TaskMaster Project">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/pranita-D24" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="#" target="_blank" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>TaskMaster - Task Management Platform</h3>
+                        <p>Full-stack platform with JWT authentication, drag-and-drop Kanban boards, and RESTful APIs. Features real-time collaboration for multi-user project management.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Django REST</span>
+                            <span>PostgreSQL</span>
+                            <span>JWT</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2: Prompt Engineering -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="{{ url_for('static', filename='images/project2.jpg') }}" alt="Prompt Engineering Project">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/pranita-D24" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="#" target="_blank" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Prompt Engineering Research (BE Project)</h3>
+                        <p>Researching advanced prompt engineering techniques, working on failures and enhancing prompt quality. Developing evaluation frameworks to assess prompt effectiveness.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>OpenAI API</span>
+                            <span>Flask</span>
+                            <span>NLP</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3: To-Do List -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="{{ url_for('static', filename='images/project3.jpg') }}" alt="To-Do List Project">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/pranita-D24" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="#" target="_blank" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>To-Do List Web Application</h3>
+                        <p>Responsive task management app with user authentication and full CRUD operations. Features dynamic UI with real-time task status tracking.</p>
+                        <div class="project-tech">
+                            <span>Flask</span>
+                            <span>SQLite</span>
+                            <span>JavaScript</span>
+                            <span>CSS</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 4: Data Analysis -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="{{ url_for('static', filename='images/project4.jpg') }}" alt="Data Analysis Project">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/pranita-D24" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="#" target="_blank" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Google Play Store Data Analysis</h3>
+                        <p>Comprehensive data analysis project focusing on data cleaning, exploratory data analysis, and visualization of Google Play Store datasets.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>Matplotlib</span>
+                            <span>Seaborn</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 5: Power BI Dashboard -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="{{ url_for('static', filename='images/project5.jpg') }}" alt="Power BI Dashboard">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/pranita-D24" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="#" target="_blank" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Interactive Power BI Dashboard</h3>
+                        <p>Built interactive dashboards for business intelligence and data visualization, enabling data-driven decision making.</p>
+                        <div class="project-tech">
+                            <span>Power BI</span>
+                            <span>DAX</span>
+                            <span>Data Analysis</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 6: Portfolio Website -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="{{ url_for('static', filename='images/project6.jpg') }}" alt="Portfolio Website">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/pranita-D24" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="#" target="_blank" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Responsive Portfolio Website</h3>
+                        <p>Modern, responsive portfolio website built with Flask backend, featuring dark mode, smooth animations, and working contact form.</p>
+                        <div class="project-tech">
+                            <span>Flask</span>
+                            <span>JavaScript</span>
+                            <span>HTML/CSS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Experience & Achievements</h2>
+                <p class="section-subtitle">My professional journey</p>
+            </div>
+            
+            <div class="experience-timeline">
+                <!-- Experience 1: NullClass -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Jan 2025 - Apr 2025</span>
+                        <h3>Data Analyst Intern</h3>
+                        <h4>NullClass (Remote)</h4>
+                        <p>Analyzed Google Play Store data using Python libraries including Pandas, Matplotlib, and Seaborn for comprehensive data cleaning, exploratory data analysis, and visualization. Created insightful visualizations to identify trends and patterns in app performance metrics.</p>
+                        <div class="timeline-tech">
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>Matplotlib</span>
+                            <span>Seaborn</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Experience 2: Social Digital Wings -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Apr 2024 - May 2024</span>
+                        <h3>Web Developer Intern</h3>
+                        <h4>Social Digital Wings, Pune</h4>
+                        <p>Built responsive websites using HTML, CSS, JavaScript, and Bootstrap. Implemented UI/UX improvements using Figma, focusing on creating user-friendly and visually appealing web interfaces.</p>
+                        <div class="timeline-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Bootstrap</span>
+                            <span>Figma</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Achievements -->
+                <div class="timeline-item">
+                    <div class="timeline-dot achievement"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2022 - 2025</span>
+                        <h3>Key Achievements</h3>
+                        <ul class="achievement-list">
+                            <li>🎓 Maintaining 8.76 CGPA in AI & ML Engineering program</li>
+                            <li>💻 Active competitive programmer on CodeChef platform</li>
+                            <li>🚀 Built multiple full-stack applications with modern tech stack</li>
+                            <li>📊 Hands-on experience with data analysis and visualization</li>
+                            <li>🌟 Strong foundation in DSA and problem-solving skills</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's work together</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p>Feel free to reach out to me for any opportunities, collaborations, or just to say hi!</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:pranitadhobale.work@gmail.com">pranitadhobale.work@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:+919579830844">+91 95798-30844</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Pune, Maharashtra, India</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-github"></i>
+                            <div>
+                                <h4>GitHub</h4>
+                                <a href="https://github.com/pranita-D24" target="_blank">github.com/pranita-D24</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-linkedin"></i>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <a href="https://linkedin.com/in/pranita-dhobale" target="_blank">linkedin.com/in/pranita-dhobale</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <span class="btn-text">Send Message</span>
+                            <span class="btn-loader" style="display: none;">
+                                <i class="fas fa-spinner fa-spin"></i>
+                            </span>
+                        </button>
+                    </form>
+                    <div class="form-message" id="form-message" style="display: none;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Pranita Dhobale. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="https://github.com/pranita-D24" target="_blank" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/pranita-dhobale" target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:pranitadhobale.work@gmail.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://codechef.com/users/each_cattle_21" target="_blank" aria-label="CodeChef">
+                        <i class="fas fa-code"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
